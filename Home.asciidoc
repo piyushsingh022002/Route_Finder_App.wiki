@@ -1,0 +1,81 @@
+# ******Welcome to the Route_Finder wiki!******
+
+****✅ Task Tracker (10-Day Development Plan)****
+**Each task is standalone and testable.**
+
+****🧭 Task 1: Project Structure + Git Setup****
+_Create repo with /frontend and /backend folders._
+
+_Setup .gitignore files for Node & .NET_
+
+_Add this README.md_
+
+_Collaborators clone and create separate branches for features._
+
+****🗺️ Task 2: Mapbox Integration (Frontend)****
+_Show interactive Mapbox map centered on user location._
+
+_Push to feature/map-setup and test map renders correctly._
+
+****✏️ Task 3: Route Drawing on Map****
+_Add draw tools using @mapbox/mapbox-gl-draw_
+
+_Enable users to draw a polyline (route)._
+
+_Export coordinates after drawing._
+
+_Console.log coordinates to verify._
+
+****⚙️ Task 4: Backend API Setup (.NET Core)****
+_Setup ASP.NET Core Web API_
+
+_Create simple test endpoint: GET /api/hello returning "Hello World"_
+
+_Connect using axios from frontend and log response_
+
+****📏 Task 5: Send Drawn Route to Backend****
+_Send route (coordinates) from frontend to backend (POST /api/route)_
+
+_Receive the data and log it on backend to verify_
+
+****📐 Task 6: Distance, Time & Price Calculation****
+_Calculate:_
+
+_Total distance (Haversine formula or external lib)_
+
+_Estimated time (based on avg speed)_
+
+_Price (₹/km)_
+
+_Return result in API response and display on frontend._
+
+****🚗 Task 7: Booking the Ride****
+_Add a “Book this Ride” button_
+
+_Create Bookings table in DB_
+
+_Save route, distance, time, price in DB using Dapper_
+
+****📋 Task 8: View All Bookings (Admin View)****
+_Add /bookings route (admin-only)_
+
+_Fetch all bookings from backend and display in table format_
+
+****💄 Task 9: UI/UX Enhancements****
+_Add proper loading states_
+
+_Form validations_
+
+_Basic styling using Tailwind/Bootstrap_
+
+****🚀 Task 10: Final Testing & Deployment****
+_Final test of all flows_
+
+****Deploy:****
+
+**Frontend on Vercel**
+
+**Backend on Render / Railway / Localhost for demo**
+
+**Add screenshots + demo GIF to this README**
+
